@@ -181,6 +181,7 @@ function renderFooter() {
             <li><a href="contact.html"><span class="english-text">Contact Us</span><span class="telugu-text">సంప్రదించండి</span></a></li>
             <li><a href="${SITE.youtube}" target="_blank"><span class="english-text">YouTube Channel</span><span class="telugu-text">YouTube ఛానల్</span></a></li>
             <li><a href="orphanage.html#meet-children"><span class="english-text">Sponsor a Child</span><span class="telugu-text">పిల్లవాడిని స్పాన్సర్ చేయండి</span></a></li>
+            <li><a href="https://maryhouseservices.cloud" target="_blank" rel="noopener"><span class="english-text">Mary House Supermarket &amp; Services ↗</span><span class="telugu-text">మేరీ హౌస్ సూపర్ మార్కెట్ &amp; సర్వీసెస్ ↗</span></a></li>
           </ul>
         </div>
 

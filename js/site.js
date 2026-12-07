@@ -333,7 +333,7 @@ function initReveal() {
 // Numbers come from Google Analytics. A GitHub Action (.github/workflows/site-stats.yml)
 // refreshes frontend/data/site-stats.json every hour; we read it straight from the repo
 // so no site rebuild is needed. Footer shows the total once it passes FOOTER_MIN_VISITS.
-const STATS_URL = 'https://raw.githubusercontent.com/Bensonmoses/ministry_website/main/frontend/data/site-stats.json';
+const STATS_URL = '/data/site-stats.json';   // the site's own copy (the repo is private, so raw GitHub links return 404)
 const FOOTER_MIN_VISITS = 1;   // show the real total from the first visit
 function loadSiteStats() {
   fetch(STATS_URL + '?t=' + Math.floor(Date.now() / 300000), { cache: 'no-store' })

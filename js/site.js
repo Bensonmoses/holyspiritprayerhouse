@@ -156,6 +156,10 @@ function renderFooter() {
             <a href="${SITE.facebook}" target="_blank" class="social-btn" aria-label="Facebook" title="Facebook">f</a>
             <a href="${SITE.whatsapp}" target="_blank" class="social-btn" aria-label="WhatsApp" title="WhatsApp">💬</a>
           </div>
+          <div id="appInstall" hidden style="margin-top:1.1rem;text-align:center;">
+            <button id="appInstallBtn" type="button" class="btn btn-gold" hidden style="font-size:0.85rem;"><span class="english-text">📲 Install our app</span><span class="telugu-text">📲 మా యాప్ ఇన్‌స్టాల్ చేయండి</span></button>
+            <p id="appInstallIos" hidden style="font-size:0.8rem;margin-top:0.4rem;"><span class="english-text">Get our app: on iPhone, tap Share, then Add to Home Screen.</span><span class="telugu-text">మా యాప్: ఐఫోన్‌లో Share నొక్కి, Add to Home Screen ఎంచుకోండి.</span></p>
+          </div>
         </div>
 
         <!-- Quick Links -->
@@ -405,3 +409,25 @@ document.addEventListener('DOMContentLoaded', () => {
   // Scroll-reveal
   initReveal();
 });
+
+
+// ── Install as an app (free web app, Android and iPhone) ──
+(function () {
+  let deferred = null;
+  const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  function show() {
+    const box = document.getElementById('appInstall');
+    if (!box || standalone()) return;
+    if (deferred) {
+      box.hidden = false; const b = document.getElementById('appInstallBtn'); b.hidden = false;
+      b.onclick = async () => { deferred.prompt(); try { await deferred.userChoice; } catch (e) {} deferred = null; box.hidden = true; };
+    } else if (ios) { box.hidden = false; document.getElementById('appInstallIos').hidden = false; }
+  }
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; show(); });
+  window.addEventListener('appinstalled', () => { const box = document.getElementById('appInstall'); if (box) box.hidden = true; });
+  document.addEventListener('DOMContentLoaded', () => setTimeout(show, 0));
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+  }
+})();

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T14:56:45.899Z",
-  "totalVisits": 255,
-  "totalPageViews": 837,
-  "totalUsers": 158,
+  "updated": "2026-12-08T04:09:31.116Z",
+  "totalVisits": 258,
+  "totalPageViews": 840,
+  "totalUsers": 161,
   "programs": {
     "a-day-with-jesus-2026": {
       "views": 29,
@@ -19,7 +19,7 @@
   },
   "pages": {
     "/index.html": 254,
-    "/": 195,
+    "/": 198,
     "/events.html": 168,
     "/orphanage.html": 91,
     "/family.html": 47,

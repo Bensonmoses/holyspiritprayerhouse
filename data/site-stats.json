@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T23:54:49.381Z",
-  "totalVisits": 259,
-  "totalPageViews": 841,
+  "updated": "2026-12-12T23:54:16.731Z",
+  "totalVisits": 260,
+  "totalPageViews": 842,
   "totalUsers": 162,
   "programs": {
     "a-day-with-jesus-2026": {
-      "views": 29,
+      "views": 32,
       "shares": 2
     },
     "pentecost-fasting-2026": {
@@ -18,7 +18,7 @@
     }
   },
   "pages": {
-    "/index.html": 254,
+    "/index.html": 255,
     "/": 199,
     "/events.html": 168,
     "/orphanage.html": 91,

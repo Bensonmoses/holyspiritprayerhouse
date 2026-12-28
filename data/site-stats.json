@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-27T08:32:27.872Z",
-  "totalVisits": 281,
-  "totalPageViews": 864,
-  "totalUsers": 182,
+  "updated": "2026-12-28T00:49:59.273Z",
+  "totalVisits": 283,
+  "totalPageViews": 868,
+  "totalUsers": 184,
   "programs": {
     "a-day-with-jesus-2026": {
       "views": 32,
@@ -18,10 +18,10 @@
     }
   },
   "pages": {
-    "/index.html": 256,
-    "/": 214,
+    "/index.html": 257,
+    "/": 215,
     "/events.html": 168,
-    "/orphanage.html": 91,
+    "/orphanage.html": 92,
     "/family.html": 48,
     "/about.html": 14,
     "/books.html": 13,
@@ -30,7 +30,7 @@
     "/person-praneed.html": 7,
     "/contact.html": 6,
     "/ministries.html": 5,
-    "/gallery.html": 3,
+    "/gallery.html": 4,
     "/person-esthar.html": 3,
     "/person-moses.html": 3,
     "/volunteer.html": 3,

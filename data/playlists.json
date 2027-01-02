@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:51:42.431Z",
+ "updated": "2027-01-02T18:39:02.109Z",
  "groups": [
   {
    "key": "speakers",
@@ -1127,11 +1127,17 @@
      "id": "PLc0dVtG5AHyM",
      "en": "Christmas Celebrations",
      "te": "క్రిస్మస్ పండుగ",
-     "count": 24,
-     "cover": "-HrXc_UiS7w",
-     "latest": "Christmas Message at IPC Church, Padamatipalem Chintala Meraka on 24 D",
-     "latestDate": "2024-12-25",
+     "count": 26,
+     "cover": "4Ljl1ic-xxc",
+     "latest": "క్రిస్మస్ సందడి @  బ్రాహ్మణ చెరువు పాలపర్తి వారి పేట పశ్చిమ గోదావరి జిల్లా.",
+     "latestDate": "2026-12-25",
      "recent": [
+      {
+       "id": "4Ljl1ic-xxc"
+      },
+      {
+       "id": "oQjvR9XT-kg"
+      },
       {
        "id": "SJGUNj6frW0"
       },
@@ -1170,12 +1176,6 @@
       },
       {
        "id": "OQbWn6_ZFig"
-      },
-      {
-       "id": "SJSRhS0bktA"
-      },
-      {
-       "id": "-HrXc_UiS7w"
       }
      ]
     },

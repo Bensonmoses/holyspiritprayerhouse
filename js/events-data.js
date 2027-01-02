@@ -27,6 +27,68 @@
 
 window.HSPH_EVENTS = [
   {
+    id: "christmas-brahmana-cheruvu-2026",
+    title: { en: "Christmas Celebration", te: "క్రిస్మస్ సందడి" },
+    tagline: { en: "Organized by Holy Spirit Prayer House", te: "హోలీ స్పిరిట్ ప్రేయర్ హౌస్ వారు నిర్వహించు" },
+    place: { en: "Brahmana Cheruvu (Palaparthi vari peta), West Godavari", te: "బ్రాహ్మణ చెరువు (పాలపర్తి వారి పేట), ప.గో. జిల్లా" },
+    hosts: { en: "Invited by the church believers, youth & Sunday School",
+             te: "ప్రేమతో ఆహ్వానించువారు: సంఘ విశ్వాసులు, యూత్ మరియు సండేస్కూల్" },
+    verse: { en: "Unto you is born this day … a Saviour, which is Christ the Lord. — Luke 2:11",
+             te: "నేడు రక్షకుడు మీ కొరకు పుట్టియున్నాడు, ఈయన ప్రభువైన క్రీస్తు. — లూకా 2:11" },
+    poster: "images/Events/christmas-brahmana-cheruvu-2026/poster.jpg",
+    sessions: [
+      { date: "2026-12-25", time: "18:00",
+        label:   { en: "Christmas Day · Evening", te: "క్రిస్మస్ రోజు సాయంత్రం" },
+        poster:  "images/Events/christmas-brahmana-cheruvu-2026/poster.jpg",
+        video:   "https://youtu.be/4Ljl1ic-xxc" }
+    ]
+  },
+
+  {
+    id: "christmas-penumarru-2026",
+    title: { en: "Christmas Celebration", te: "క్రిస్మస్ సందడి" },
+    tagline: { en: "Organized by Jerusalem Prayer House", te: "యెరూషలేము ప్రార్థన మందిరం వారు నిర్వహించు" },
+    place: { en: "Jai Bhim Nagar, Penumarru, West Godavari", te: "జై భీమ్ నగర్, పెనుమర్రు, ప.గో. జిల్లా" },
+    hosts: { en: "Invited by the church believers, Jai Bhim Nagar",
+             te: "ప్రేమతో ఆహ్వానించువారు: సంఘ విశ్వాసులు, జై భీమ్ నగర్" },
+    verse: { en: "Glory to God in the highest, and on earth peace. — Luke 2:14",
+             te: "సర్వోన్నతమైన స్థలములలో దేవునికి మహిమ, భూమిమీద సమాధానము. — లూకా 2:14" },
+    poster: "images/Events/christmas-penumarru-2026/poster.jpg",
+    sessions: [
+      { date: "2026-12-22", time: "18:00",
+        label:   { en: "Christmas Celebration · Evening", te: "క్రిస్మస్ సందడి · సాయంత్రం" },
+        poster:  "images/Events/christmas-penumarru-2026/poster.jpg",
+        video:   "https://youtu.be/oQjvR9XT-kg" }
+    ]
+  },
+
+  {
+    id: "penumarru-fasting-2026",
+    title: { en: "Fasting Prayer Meetings for the Church", te: "సంఘ క్షేమాభివృద్ధి కొరకు ఉపవాస ప్రార్థన కూడికలు" },
+    tagline: { en: "Organized by Jerusalem Prayer House", te: "యెరూషలేము ప్రార్థన మందిరం వారు నిర్వహించు" },
+    place: { en: "Jai Bhim Nagar, Penumarru, West Godavari", te: "జై భీమ్ నగర్, పెనుమర్రు, ప.గో. జిల్లా" },
+    hosts: { en: "Invited by the church believers, Jai Bhim Nagar",
+             te: "ప్రేమతో ఆహ్వానించువారు: సంఘ విశ్వాసులు, జై భీమ్ నగర్" },
+    verse: { en: "So the church … had peace and was being built up. — Acts 9:31",
+             te: "సంఘము క్షేమాభివృద్ధి నొందుచు సమాధానము కలిగియుండెను. — అపొ 9:31" },
+    poster: "images/Events/penumarru-fasting-2026/poster.jpg",
+    sessions: [
+      { date: "2026-11-13", time: "19:00",
+        label:   { en: "Day 1 · Night", te: "మొదటి రోజు రాత్రి" },
+        poster:  "images/Events/penumarru-fasting-2026/poster.jpg",
+        video:   "https://youtu.be/sUs72-q9tks" },
+      { date: "2026-11-14", time: "10:00",
+        label:   { en: "Day 2 · Morning", te: "రెండవ రోజు పగలు" },
+        poster:  "images/Events/penumarru-fasting-2026/poster.jpg",
+        video:   "https://youtu.be/_jA1j41N-L0" },
+      { date: "2026-11-14", time: "19:00",
+        label:   { en: "Day 2 · Night", te: "రెండవ రోజు రాత్రి" },
+        poster:  "images/Events/penumarru-fasting-2026/poster.jpg",
+        video:   "https://youtu.be/v0sIku8r98I" }
+    ]
+  },
+
+  {
     id: "brahmana-cheruvu-fasting-2026",
     title: {
       en: "Pentecost Fasting Prayer Meetings",
